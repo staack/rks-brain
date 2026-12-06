@@ -1,0 +1,23 @@
+[package]
+name = "rks_cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rks"
+path = "src/main.rs"
+
+[dependencies]
+rks_core = { path = "../rks_core" }
+clap.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+tempfile.workspace = true
+shlex = "1.3"
+
+# Terminal presentation belongs to the CLI, never the storage/API core.
+crossterm.workspace = true
+unicode-width = "0.1"

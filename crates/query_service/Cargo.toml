@@ -1,0 +1,18 @@
+[package]
+name = "query_service"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+rusqlite.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+
+[dev-dependencies]
+tempfile = "3.10"
+index_engine = { path = "../index_engine" }
+vault_watcher = { path = "../vault_watcher" }
