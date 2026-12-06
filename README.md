@@ -2,6 +2,8 @@
 
 RKS Brain gives MCP clients a persistent project memory. Save a decision in Pi, close the session, and ask Claude Code or Codex for the reason later. You can inspect the Markdown note, its source and its revision. A Rust executable maintains the local store and search index. A Python server exposes the memory tools over standard input and output.
 
+To have an agent install and configure RKS for your project, give it the [agent setup instructions](AGENT-SETUP.md).
+
 ## Get started
 
 The v0.1.0 Linux bundle targets x86-64 with glibc 2.39 or newer and was tested on Debian 13. Extract it into a directory you intend to keep. It contains the executable, launcher and MCP server. You need Python 3.9 or newer. You can also build from source on Linux or macOS with a recent stable Rust toolchain, Cargo and a C compiler for bundled SQLite. From a source checkout, run:
